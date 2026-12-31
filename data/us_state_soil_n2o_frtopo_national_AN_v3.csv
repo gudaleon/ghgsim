@@ -1,0 +1,10 @@
+variant,before_MMT,after_MMT,epa_2022_Tg,before_over_epa,after_over_epa,n_states,adjusted_counties,note
+D_allocated:soil_N2O,82.385144,158.794302,290.800366,0.2833,0.5461,50,2988,"consistency check, not validation; Liang dry EF applied for 2988 counties with computed FR_Topo_US; indirect soil N2O unchanged"
+D_allocated:soil_direct,64.992826,141.401984,262.476265,0.2476,0.5387,50,2988,"consistency check, not validation; Liang dry EF applied for 2988 counties with computed FR_Topo_US; indirect soil N2O unchanged"
+D_allocated:soil_indirect,17.392318,17.392318,28.324101,0.6140,0.6140,50,2988,"consistency check, not validation; Liang dry EF applied for 2988 counties with computed FR_Topo_US; indirect soil N2O unchanged"
+disclosed:soil_N2O,79.144112,154.239849,290.800366,0.2722,0.5304,50,2988,"consistency check, not validation; Liang dry EF applied for 2988 counties with computed FR_Topo_US; indirect soil N2O unchanged"
+disclosed:soil_direct,62.892472,137.988209,262.476265,0.2396,0.5257,50,2988,"consistency check, not validation; Liang dry EF applied for 2988 counties with computed FR_Topo_US; indirect soil N2O unchanged"
+disclosed:soil_indirect,16.251639,16.251639,28.324101,0.5738,0.5738,50,2988,"consistency check, not validation; Liang dry EF applied for 2988 counties with computed FR_Topo_US; indirect soil N2O unchanged"
+reconstructed:soil_N2O,79.144112,154.239849,290.800366,0.2722,0.5304,50,2988,"consistency check, not validation; Liang dry EF applied for 2988 counties with computed FR_Topo_US; indirect soil N2O unchanged"
+reconstructed:soil_direct,62.892472,137.988209,262.476265,0.2396,0.5257,50,2988,"consistency check, not validation; Liang dry EF applied for 2988 counties with computed FR_Topo_US; indirect soil N2O unchanged"
+reconstructed:soil_indirect,16.251639,16.251639,28.324101,0.5738,0.5738,50,2988,"consistency check, not validation; Liang dry EF applied for 2988 counties with computed FR_Topo_US; indirect soil N2O unchanged"
