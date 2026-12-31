@@ -1,0 +1,10 @@
+variant,before_MMT,v2_MMT,epa_2022_Tg,before_over_epa,v2_over_epa,n_states,adjusted_counties,note
+D_allocated:soil_N2O,82.385144,135.679836,290.800366,0.2833,0.4666,50,2988,"consistency check, not validation; Liang dry EF with HOLOS.N2O.fr_topo_us_drainage_v2; indirect unchanged"
+D_allocated:soil_direct,64.992826,118.287518,262.476265,0.2476,0.4507,50,2988,"consistency check, not validation; Liang dry EF with HOLOS.N2O.fr_topo_us_drainage_v2; indirect unchanged"
+D_allocated:soil_indirect,17.392318,17.392318,28.324101,0.6140,0.6140,50,2988,"consistency check, not validation; Liang dry EF with HOLOS.N2O.fr_topo_us_drainage_v2; indirect unchanged"
+disclosed:soil_N2O,79.144112,131.395219,290.800366,0.2722,0.4518,50,2988,"consistency check, not validation; Liang dry EF with HOLOS.N2O.fr_topo_us_drainage_v2; indirect unchanged"
+disclosed:soil_direct,62.892472,115.143579,262.476265,0.2396,0.4387,50,2988,"consistency check, not validation; Liang dry EF with HOLOS.N2O.fr_topo_us_drainage_v2; indirect unchanged"
+disclosed:soil_indirect,16.251639,16.251639,28.324101,0.5738,0.5738,50,2988,"consistency check, not validation; Liang dry EF with HOLOS.N2O.fr_topo_us_drainage_v2; indirect unchanged"
+reconstructed:soil_N2O,79.144112,131.395219,290.800366,0.2722,0.4518,50,2988,"consistency check, not validation; Liang dry EF with HOLOS.N2O.fr_topo_us_drainage_v2; indirect unchanged"
+reconstructed:soil_direct,62.892472,115.143579,262.476265,0.2396,0.4387,50,2988,"consistency check, not validation; Liang dry EF with HOLOS.N2O.fr_topo_us_drainage_v2; indirect unchanged"
+reconstructed:soil_indirect,16.251639,16.251639,28.324101,0.5738,0.5738,50,2988,"consistency check, not validation; Liang dry EF with HOLOS.N2O.fr_topo_us_drainage_v2; indirect unchanged"

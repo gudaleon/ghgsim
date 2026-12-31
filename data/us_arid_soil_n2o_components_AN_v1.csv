@@ -1,0 +1,22 @@
+system,component,epa_2020_MMT,epa_citation,ghgsim_2019_direct_MMT,ghgsim_2019_indirect_MMT
+cropland,total,179.6,Table A-180 year 2020,,
+cropland,tier3_inorganic_N,53.8,Table A-180 year 2020,,
+cropland,tier3_managed_manure,7.6,Table A-180 year 2020,,
+cropland,tier3_crop_residue_N,34.7,Table A-180 year 2020,,
+cropland,tier3_min_SOM_asymbiotic,64.3,Table A-180 year 2020,0,0
+cropland,tier1_inorganic_N,9.4,Table A-180 year 2020,,
+cropland,tier1_managed_manure,6.7,Table A-180 year 2020,,
+cropland,tier1_other_organic,0.1,Table A-180 year 2020,,
+cropland,tier1_crop_residue_N,2.9,Table A-180 year 2020,,
+grassland,total,78.5,Table A-181 year 2020,,
+grassland,tier3_inorganic_N,below_0.05,Table A-181 year 2020; table symbol +,,
+grassland,tier3_managed_manure,below_0.05,Table A-181 year 2020; table symbol +,,
+grassland,tier3_PRP,7.4,Table A-181 year 2020,,
+grassland,tier3_grass_residue_N,28.2,Table A-181 year 2020,0,0
+grassland,tier3_min_SOM_asymbiotic,36.2,Table A-181 year 2020,0,0
+grassland,tier1_PRP,6.3,Table A-181 year 2020,,
+grassland,tier1_treated_sewage_sludge,0.4,Table A-181 year 2020,,
+ghgsim_national,synthetic_N,,"county D_allocated IPCC 2019, before FR_Topo",40.513191,7.954253
+ghgsim_national,manure_N_applied,,"county D_allocated IPCC 2019, before FR_Topo",6.674938,3.694033
+ghgsim_national,PRP,,"county D_allocated IPCC 2019, before FR_Topo",5.078310,3.719852
+ghgsim_national,crop_residue,,"county D_allocated IPCC 2019, before FR_Topo",12.726387,2.024180

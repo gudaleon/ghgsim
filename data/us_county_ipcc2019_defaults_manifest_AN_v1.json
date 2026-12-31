@@ -1,0 +1,44 @@
+{
+  "path": "us_county_ipcc2019_defaults_AN_v1",
+  "county_results": "data/us_county_2006_vs_2019_AN_v2.csv.gz",
+  "ipcc_params": "data/ipcc_params_AN_v10.csv",
+  "holos_params_checked": "data/holos_params_us_AN_v5.csv",
+  "note": "County Tier 1 already uses IPCC 2019 Nrate, TAM, pasture MCF, EF3PRP, and EF1. Holos v5 defaults match those IPCC cells. The v2 county path and its outputs are unchanged.",
+  "checks": [
+    {
+      "holos_key": "HOLOS.Nrate.dairy|VT",
+      "ipcc_key": "IPCC2019.Nrate.dairy|north_america",
+      "value": 0.59
+    },
+    {
+      "holos_key": "HOLOS.Nrate.dairy|DE",
+      "ipcc_key": "IPCC2019.Nrate.dairy|north_america",
+      "value": 0.59
+    },
+    {
+      "holos_key": "HOLOS.Nrate.beef|VT",
+      "ipcc_key": "IPCC2019.Nrate.other_cattle|north_america",
+      "value": 0.4
+    },
+    {
+      "holos_key": "HOLOS.Nrate.beef|DE",
+      "ipcc_key": "IPCC2019.Nrate.other_cattle|north_america",
+      "value": 0.4
+    },
+    {
+      "holos_key": "HOLOS.TAM.dairy|VT",
+      "ipcc_key": "IPCC2019.TAM.dairy|north_america",
+      "value": 650.0
+    },
+    {
+      "holos_key": "HOLOS.TAM.dairy|DE",
+      "ipcc_key": "IPCC2019.TAM.dairy|north_america",
+      "value": 650.0
+    },
+    {
+      "holos_key": "HOLOS.MCF.pasture|US",
+      "ipcc_key": "IPCC2019.MCF.pasture|all",
+      "value": 0.0047
+    }
+  ]
+}
