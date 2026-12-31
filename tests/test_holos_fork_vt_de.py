@@ -53,6 +53,9 @@ def test_registered_forks_include_turkey_zero():
         "HOLOS.STORAGE.cli_no_drain",
         "HOLOS.STORAGE.carbon_removal",
         "HOLOS.NEX.calf_nrate",
+        "HOLOS.NEX.swine_prgain_weight",
+        "HOLOS.NEX.preweaned_bedding",
+        "HOLOS.NEX.dairy_calf_bedding",
         "HOLOS.N2O.ef1",
     }
 

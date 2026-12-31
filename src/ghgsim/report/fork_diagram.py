@@ -56,7 +56,12 @@ STAGE_PREFERRED_IDS: dict[str, tuple[str, ...]] = {
         "HOLOS.STORAGE.cli_no_drain",
         "HOLOS.STORAGE.carbon_removal",
     ),
-    "N_excretion": ("HOLOS.NEX.calf_nrate",),
+    "N_excretion": (
+        "HOLOS.NEX.calf_nrate",
+        "HOLOS.NEX.swine_prgain_weight",
+        "HOLOS.NEX.preweaned_bedding",
+        "HOLOS.NEX.dairy_calf_bedding",
+    ),
     "N2O": ("HOLOS.N2O.ef1",),
 }
 
