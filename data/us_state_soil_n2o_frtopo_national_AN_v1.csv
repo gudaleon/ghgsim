@@ -1,0 +1,10 @@
+variant,ghgsim_2019_MMT,epa_2022_Tg,ghgsim_2019_over_epa,n_states,fr_topo_assigned_counties,note
+D_allocated:soil_N2O,82.385144,290.800366,0.2833,50,0,"consistency check, not validation; FR_Topo assigned for 0 of 4 derived counties; Liang dry EF not applied"
+D_allocated:soil_direct,64.992826,262.476265,0.2476,50,0,"consistency check, not validation; FR_Topo assigned for 0 of 4 derived counties; Liang dry EF not applied"
+D_allocated:soil_indirect,17.392318,28.324101,0.6140,50,0,"consistency check, not validation; FR_Topo assigned for 0 of 4 derived counties; Liang dry EF not applied"
+disclosed:soil_N2O,79.144112,290.800366,0.2722,50,0,"consistency check, not validation; FR_Topo assigned for 0 of 4 derived counties; Liang dry EF not applied"
+disclosed:soil_direct,62.892472,262.476265,0.2396,50,0,"consistency check, not validation; FR_Topo assigned for 0 of 4 derived counties; Liang dry EF not applied"
+disclosed:soil_indirect,16.251639,28.324101,0.5738,50,0,"consistency check, not validation; FR_Topo assigned for 0 of 4 derived counties; Liang dry EF not applied"
+reconstructed:soil_N2O,79.144112,290.800366,0.2722,50,0,"consistency check, not validation; FR_Topo assigned for 0 of 4 derived counties; Liang dry EF not applied"
+reconstructed:soil_direct,62.892472,262.476265,0.2396,50,0,"consistency check, not validation; FR_Topo assigned for 0 of 4 derived counties; Liang dry EF not applied"
+reconstructed:soil_indirect,16.251639,28.324101,0.5738,50,0,"consistency check, not validation; FR_Topo assigned for 0 of 4 derived counties; Liang dry EF not applied"
