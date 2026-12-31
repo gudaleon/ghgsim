@@ -1,0 +1,22 @@
+variant,category,before_ghgsim_2019_MMT,after_ghgsim_2019_MMT,before_2019_over_epa,after_2019_over_epa,note
+D_allocated,enteric_CH4,183.163837,183.163837,0.9511,0.9511,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+D_allocated,manure_CH4,59.245279,59.245279,0.9153,0.9153,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+D_allocated,manure_N2O,16.591157,16.591157,0.9763,0.9763,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+D_allocated,soil_N2O,82.385144,82.385144,0.2833,0.2833,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+D_allocated,total_in_scope,341.385417,341.385417,0.6041,0.6041,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+D_allocated,soil_direct,64.992826,64.992826,0.2476,0.2476,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+D_allocated,soil_indirect,17.392318,17.392318,0.6140,0.6140,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+disclosed,enteric_CH4,142.226356,142.226356,0.7385,0.7385,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+disclosed,manure_CH4,52.587697,52.587697,0.8125,0.8125,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+disclosed,manure_N2O,13.645758,13.645758,0.8030,0.8030,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+disclosed,soil_N2O,79.144112,79.144112,0.2722,0.2722,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+disclosed,total_in_scope,287.603922,287.603922,0.5089,0.5089,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+disclosed,soil_direct,62.892472,62.892472,0.2396,0.2396,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+disclosed,soil_indirect,16.251639,16.251639,0.5738,0.5738,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+reconstructed,enteric_CH4,142.226356,142.226356,0.7385,0.7385,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+reconstructed,manure_CH4,52.587697,52.587697,0.8125,0.8125,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+reconstructed,manure_N2O,13.645758,13.645758,0.8030,0.8030,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+reconstructed,soil_N2O,79.144112,79.144112,0.2722,0.2722,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+reconstructed,total_in_scope,287.603922,287.603922,0.5089,0.5089,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+reconstructed,soil_direct,62.892472,62.892472,0.2396,0.2396,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.
+reconstructed,soil_indirect,16.251639,16.251639,0.5738,0.5738,County Tier 1 results already use IPCC 2019 factors and do not read holos_params_us_AN_v5.csv or holos_params_canada_AN_v12.csv.

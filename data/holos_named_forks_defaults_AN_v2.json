@@ -1,0 +1,50 @@
+[
+  {
+    "id": "HOLOS.Nrate.dairy.ipcc2006_0.44",
+    "default_value": 0.59,
+    "fork_value": 0.44,
+    "source": "IPCC 2019 Table 10.19 (Updated) p. 10.83; fork IPCC 2006 Table 10.19 p. 10.59"
+  },
+  {
+    "id": "HOLOS.Nrate.beef.ipcc2006_0.31",
+    "default_value": 0.4,
+    "fork_value": 0.31,
+    "source": "IPCC 2019 Table 10.19 (Updated) p. 10.83; fork IPCC 2006 Table 10.19 p. 10.59"
+  },
+  {
+    "id": "HOLOS.MCF.pasture.ipcc2006",
+    "default_value": 0.0047,
+    "fork_value": 0.01,
+    "source": "IPCC 2019 Table 10.17 (Updated) continued p. 10.69; fork IPCC 2006 Table 10.17 p. 10.44"
+  },
+  {
+    "id": "HOLOS.Ym.beef_finisher_barley.holos_3.5",
+    "default_value": 4.0,
+    "fork_value": 3.5,
+    "source": "IPCC 2019 Table 10.12 (Updated) p. 10.46; fork Holos 3.5"
+  },
+  {
+    "id": "HOLOS.TAM.dairy.holos_687",
+    "default_value": 650,
+    "fork_value": 687,
+    "source": "IPCC 2019 Table 10A.5 (New) p. 10.117; fork Holos 687"
+  },
+  {
+    "id": "HOLOS.TAM.beef_cow.holos_610",
+    "default_value": 407,
+    "fork_value": 610,
+    "source": "IPCC 2019 Table 10A.5 (New) p. 10.117; fork Holos 610"
+  },
+  {
+    "id": "HOLOS.TAM.us_epa",
+    "default_value": "650 dairy; 407 beef",
+    "fork_value": "EPA 2025 Table A-177",
+    "source": "IPCC 2019 Table 10A.5 (New) p. 10.117; fork EPA 2025 Table A-177"
+  },
+  {
+    "id": "HOLOS.YM.dairy",
+    "default_value": 5.6,
+    "fork_value": 6.5,
+    "source": "Not flipped. IPCC 2019 Table 10.12 (Updated) p. 10.46 needs milk class, digestibility, and NDF. NDF was not opened for this key."
+  }
+]
