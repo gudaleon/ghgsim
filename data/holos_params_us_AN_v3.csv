@@ -1,0 +1,34 @@
+key,value,units,dist,dist_lower,dist_upper,source_doi_or_url,table,equation,page,region,status,verified_by,verified_date,notes
+HOLOS.GE.dairy|VT,401.2,MJ/day,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 VT WMS 2022,,A-177,VT,VERIFIED,,,EPA-derived GE VT dairy
+HOLOS.Ym.dairy|VT,5.7,% GE,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 VT WMS 2022,,A-177,VT,VERIFIED,,,EPA per-state Ym VT
+HOLOS.GE.beef|VT,220.5,MJ/day,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 VT WMS 2022,,A-177,VT,VERIFIED,,,EPA-derived GE VT beef
+HOLOS.Ym.beef|VT,6.5,% GE,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 VT WMS 2022,,A-177,VT,VERIFIED,,,EPA per-state Ym VT beef
+HOLOS.GE.dairy|DE,382.9,MJ/day,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 DE WMS 2022,,A-177,DE,VERIFIED,,,EPA-derived GE DE dairy
+HOLOS.Ym.dairy|DE,5.8,% GE,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 DE WMS 2022,,A-177,DE,VERIFIED,,,EPA per-state Ym DE
+HOLOS.GE.beef|DE,197.1,MJ/day,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 DE WMS 2022,,A-177,DE,VERIFIED,,,EPA-derived GE DE beef
+HOLOS.Ym.beef|DE,6.5,% GE,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 DE WMS 2022,,A-177,DE,VERIFIED,,,EPA per-state Ym DE beef
+HOLOS.VS.dairy|VT,7.4466,kg/day,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 VT WMS 2022,,A-177,VT,VERIFIED,,,EPA VS VT dairy
+HOLOS.Nrate.dairy|VT,0.47,kg N/(1000 kg mass)/day,uniform,,,IPCC 2006 Vol4 Ch10,Table 10A-5,,10.78,VT,UNVERIFIED,opened IPCC 2006 Ch 10 and EPA 2025 Annex 3 Part B,2026-12-31,"Checked 2026-12-31 against IPCC 2006 Table 10.19 p. 10.59. North America dairy Nrate is 0.44. Asia dairy is 0.47. Stored 0.47 does not match the North America cell. Cited Table 10A-5 is the other-cattle MCF derivation, not the Nrate table. Value left unchanged."
+HOLOS.TAM.dairy|VT,679.9,kg,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 VT WMS 2022,,A-177,VT,VERIFIED,,,EPA TAM VT dairy
+HOLOS.B0.dairy|VT,0.24,m3 CH4/kg VS,fixed,,,https://www.ipcc-nggip.iges.or.jp/public/2006gl/,Table 10A-4,,10.77,VT,VERIFIED,Phase 2 vs IPCC2006.B0.dairy|north_america,2026-11-01,v1 cited Table 10A-7; cattle dairy B0 is Table 10A-4
+HOLOS.Nex.dairy|VT,153.0,kg N/year,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 VT WMS 2022,,A-177,VT,VERIFIED,,,EPA Nex VT dairy overrides Nrate*TAM
+HOLOS.VS.beef|VT,4.0,kg/day,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 VT WMS 2022,,A-177,VT,VERIFIED,,,EPA VS VT beef
+HOLOS.Nrate.beef|VT,0.31,kg N/(1000 kg mass)/day,uniform,0.155,0.465,https://www.ipcc-nggip.iges.or.jp/public/2006gl/,Table 10.19,,10.59,VT,VERIFIED,Phase 2 vs IPCC2006.Nrate.other_cattle|north_america,2026-11-01,v1 cited Table 10A-5; Nrate table is 10.19
+HOLOS.TAM.beef|VT,488.7,kg,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 VT WMS 2022,,A-177,VT,VERIFIED,,,EPA TAM VT beef
+HOLOS.B0.beef|VT,0.17,m3 CH4/kg VS,fixed,,,IPCC 2006 Vol4 Ch10,Table 10A-7,,10.82,VT,UNVERIFIED,opened IPCC 2006 Ch 10 and EPA 2025 Annex 3 Part B,2026-12-31,"Checked 2026-12-31. IPCC 2006 Table 10A-5 p. 10.78 North America other cattle Bo is 0.19. Table 10A-7 is market swine, not cattle. EPA 2025 Annex 3 Part B Table A-154 lists B0 0.17 for dairy heifers and NOF cattle, and 0.33 for feedlot cattle. Stored 0.17 matches the EPA NOF cell and does not match IPCC other-cattle 0.19. Value left unchanged."
+HOLOS.Nex.beef|VT,44.0,kg N/year,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 VT WMS 2022,,A-177,VT,VERIFIED,,,EPA Nex VT beef
+HOLOS.VS.dairy|DE,7.1,kg/day,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 DE WMS 2022,,A-177,DE,VERIFIED,,,EPA VS DE dairy
+HOLOS.Nrate.dairy|DE,0.47,kg N/(1000 kg mass)/day,uniform,,,IPCC 2006 Vol4 Ch10,Table 10A-5,,10.78,DE,UNVERIFIED,opened IPCC 2006 Ch 10 and EPA 2025 Annex 3 Part B,2026-12-31,Same check as VT dairy Nrate. Table 10.19 North America dairy is 0.44; stored 0.47 matches the Asia cell. Value left unchanged.
+HOLOS.TAM.dairy|DE,679.9,kg,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 DE WMS 2022,,A-177,DE,VERIFIED,,,EPA TAM DE dairy
+HOLOS.B0.dairy|DE,0.24,m3 CH4/kg VS,fixed,,,https://www.ipcc-nggip.iges.or.jp/public/2006gl/,Table 10A-4,,10.77,DE,VERIFIED,Phase 2 vs IPCC2006.B0.dairy|north_america,2026-11-01,v1 cited Table 10A-7; cattle dairy B0 is Table 10A-4
+HOLOS.Nex.dairy|DE,145.8,kg N/year,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 DE WMS 2022,,A-177,DE,VERIFIED,,,EPA Nex DE dairy
+HOLOS.VS.beef|DE,3.6,kg/day,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 DE WMS 2022,,A-177,DE,VERIFIED,,,EPA VS DE beef
+HOLOS.Nrate.beef|DE,0.31,kg N/(1000 kg mass)/day,uniform,0.155,0.465,https://www.ipcc-nggip.iges.or.jp/public/2006gl/,Table 10.19,,10.59,DE,VERIFIED,Phase 2 vs IPCC2006.Nrate.other_cattle|north_america,2026-11-01,v1 cited Table 10A-5; Nrate table is 10.19
+HOLOS.TAM.beef|DE,488.7,kg,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 DE WMS 2022,,A-177,DE,VERIFIED,,,EPA TAM DE beef
+HOLOS.B0.beef|DE,0.17,m3 CH4/kg VS,fixed,,,IPCC 2006 Vol4 Ch10,Table 10A-7,,10.82,DE,UNVERIFIED,opened IPCC 2006 Ch 10 and EPA 2025 Annex 3 Part B,2026-12-31,Same check as VT beef B0. IPCC Table 10A-5 North America other cattle Bo is 0.19. EPA 2025 Table A-154 NOF cattle B0 is 0.17. Value left unchanged.
+HOLOS.Nex.beef|DE,39.5,kg N/year,uniform,,,EPA 2025 Inventory Annex 3.11,Table A-177 DE WMS 2022,,A-177,DE,VERIFIED,,,EPA Nex DE beef
+HOLOS.MCF.liquid_nocrust|US,0.27,fraction,fixed,,,https://www.ipcc-nggip.iges.or.jp/public/2006gl/,Table 10.17,,10.44,US,VERIFIED,Phase 2 vs IPCC2006.MCF.liquid_nocrust|15C,2026-11-01,15C zone
+HOLOS.MCF.solid_storage|US,0.04,fraction,fixed,,,https://www.ipcc-nggip.iges.or.jp/public/2006gl/,Table 10.17,,10.44,US,VERIFIED,Phase 2 vs IPCC2006.MCF.solid_storage|15C,2026-11-01,15C zone
+HOLOS.MCF.pasture|US,0.02,fraction,fixed,,,IPCC 2006 Vol4 Ch10,Table 10.17,,10.52,US,UNVERIFIED,opened IPCC 2006 Ch 10 and EPA 2025 Annex 3 Part B,2026-12-31,"Checked 2026-12-31. IPCC 2006 Table 10.17 p. 10.44 pasture/range/paddock is 1.0% at <=10 C, 1.5% in the cool block that includes 15 C, and 2.0% in the warm block. Table 10A-5 p. 10.78 pasture MCF is 1.5% at 15 C and 1.0% at 10-14 C. Stored 0.02 matches the warm 2.0% cell, not the 15 C cell. Cited page 10.52 is not the table page. Value left unchanged."
+HOLOS.MCF.daily_spread|US,0.005,fraction,fixed,,,https://www.ipcc-nggip.iges.or.jp/public/2006gl/,Table 10.17,,10.44,US,VERIFIED,Phase 2 vs IPCC2006.MCF.daily_spread|15C,2026-11-01,15C zone
+HOLOS.MCF.lagoon|US,0.74,fraction,fixed,,,https://www.ipcc-nggip.iges.or.jp/public/2006gl/,Table 10A-4,,10.77,US,VERIFIED,Phase 2 vs IPCC2006.MCF.lagoon|15C,2026-11-01,15C lagoon MCF reproduced from Table 10.17 in Table 10A-4 header

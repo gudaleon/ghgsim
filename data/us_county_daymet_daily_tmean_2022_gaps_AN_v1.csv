@@ -1,0 +1,6 @@
+fips,state,county,reason
+02016,AK,Aleutians West Census Area,HTTP Error 400: BAD REQUEST
+06075,CA,San Francisco County,HTTP Error 400: BAD REQUEST
+22075,LA,Plaquemines Parish,HTTP Error 400: BAD REQUEST
+23013,ME,Knox County,HTTP Error 400: BAD REQUEST
+48007,TX,Aransas County,HTTP Error 400: BAD REQUEST
