@@ -1,0 +1,6 @@
+column,soil_MMT,epa_2022_Tg,soil_over_epa,counties_with_value
+fr_topo_us,135.679836,290.801611,0.4666,3028
+fr_topo_sens_tile_2017,135.525612,290.801611,0.4660,3028
+fr_topo_sens_ditch_2022,134.735641,290.801611,0.4633,3028
+fr_topo_sens_tile_plus_ditch_2022,124.488428,290.801611,0.4281,3028
+fr_topo_sens_agtile,136.302284,290.801611,0.4687,3028
