@@ -57,6 +57,7 @@ def test_registered_forks_include_turkey_zero():
         "HOLOS.NEX.preweaned_bedding",
         "HOLOS.NEX.dairy_calf_bedding",
         "HOLOS.N2O.ef1",
+        "HOLOS.N2OIND.tan_removal",
     }
 
 
