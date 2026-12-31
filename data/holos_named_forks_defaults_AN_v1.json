@@ -1,0 +1,62 @@
+[
+  {
+    "id": "HOLOS.Nrate.dairy.us_asia_0.47",
+    "default_key": "HOLOS.Nrate.dairy|VT and HOLOS.Nrate.dairy|DE",
+    "default_value": 0.44,
+    "fork_value": 0.47,
+    "units": "kg N/(1000 kg mass)/day",
+    "why_default": "IPCC 2006 Vol 4 Ch 10 Table 10.19 p. 10.59 North America dairy Nrate",
+    "why_fork": "Previous US stored value. IPCC 2006 Table 10.19 Asia dairy Nrate is 0.47.",
+    "loaded_registry": "Not added to data/holos_forks_AN_v10.json. The existing fork-set test pins that registry's id set, and this task adds files only."
+  },
+  {
+    "id": "HOLOS.B0.beef.holos_0.17",
+    "default_key": "HOLOS.B0.beef|VT, HOLOS.B0.beef|DE, and HOLOS.B0.beef|canada",
+    "default_value": 0.19,
+    "fork_value": 0.17,
+    "units": "m3 CH4/kg VS",
+    "why_default": "IPCC 2006 Vol 4 Ch 10 Table 10A-5 p. 10.78 North America other cattle Bo. IPCC 2019 Table 10.16A p. 10.67 non-dairy cattle North America is also 0.19.",
+    "why_fork": "Previous stored value. EPA 2025 Annex 3 Part B Table A-154 also lists 0.17 for dairy heifers and NOF cattle. That EPA cell is a selectable cited option, not the default.",
+    "loaded_registry": "Not added to data/holos_forks_AN_v10.json. See the registry note on the dairy Nrate fork."
+  },
+  {
+    "id": "HOLOS.B0.beef.epa_feedlot_0.33",
+    "default_key": "HOLOS.B0.beef|VT and HOLOS.B0.beef|DE",
+    "default_value": 0.19,
+    "fork_value": 0.33,
+    "units": "m3 CH4/kg VS",
+    "why_default": "IPCC 2006 Table 10A-5 p. 10.78 North America other cattle Bo",
+    "why_fork": "EPA 2025 Annex 3 Part B Table A-154 feedlot cattle B0. Selectable cited option, not the default.",
+    "loaded_registry": "Not added to data/holos_forks_AN_v10.json. See the registry note on the dairy Nrate fork."
+  },
+  {
+    "id": "HOLOS.MCF.pasture.us_warm_0.02",
+    "default_key": "HOLOS.MCF.pasture|US",
+    "default_value": 0.01,
+    "fork_value": 0.02,
+    "units": "fraction",
+    "why_default": "IPCC 2006 Vol 4 Ch 10 Table 10.17 p. 10.44 pasture MCF for the VT and DE county mean annual temperatures, which fall in the verified rows whose pasture MCF is 0.01.",
+    "why_fork": "Previous US stored value. It matches the IPCC 2006 warm pasture cell at MAT >= 26 C, not the VT or DE climate.",
+    "loaded_registry": "Not added to data/holos_forks_AN_v10.json. See the registry note on the dairy Nrate fork."
+  },
+  {
+    "id": "HOLOS.MCF.pasture.canada_cool_holos_0.015",
+    "default_key": "HOLOS.MCF.pasture|cool",
+    "default_value": 0.01,
+    "fork_value": 0.015,
+    "units": "fraction",
+    "why_default": "IPCC 2006 Vol 4 Ch 10 Table 10.17 p. 10.44 pasture MCF at MAT <= 10 C",
+    "why_fork": "Previous Canada cool value. It matches the IPCC 2006 15 C pasture cell.",
+    "loaded_registry": "Not added to data/holos_forks_AN_v10.json. See the registry note on the dairy Nrate fork."
+  },
+  {
+    "id": "HOLOS.YM.dairy",
+    "default_key": "HOLOS.Ym.dairy_lactating|canada",
+    "default_value": 5.6,
+    "fork_value": 6.5,
+    "units": "% GE",
+    "why_default": "Unchanged. The loaded registry default remains eccc_2022_canada. The replacement IPCC value is an open question.",
+    "why_fork": "IPCC 2006 Table 10.12 p. 10.30 dairy Ym 6.5 remains the existing selectable option ipcc2006_table_10_12.",
+    "loaded_registry": "Existing fork HOLOS.YM.dairy in data/holos_forks_AN_v10.json. Default not flipped."
+  }
+]
