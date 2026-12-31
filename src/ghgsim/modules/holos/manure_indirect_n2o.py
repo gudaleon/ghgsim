@@ -1,9 +1,10 @@
 """Indirect manure N2O (Holos V4 Section 4.3).
 
 Equations are the printed ones in Pogue et al. 2026, pages 173-188
-(PDF commit 913bc8c). Coefficients were read from page images. This is not a
-translation of the GPL sources. File:line notes record where the opened C#
-at commit 16c0fa7146b3 departs from that print.
+(PDF commit 913bc8c). Coefficients were read from page images.
+This is not a translation of the GPL sources.
+File:line notes record where the opened C# at commit 16c0fa7146b3
+departs from that print.
 
 Housing and storage emission factors (Tables 43 and 44), climate
 volatilization and leaching factors (Table 36), dairy barn temperature
