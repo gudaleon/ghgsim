@@ -1,0 +1,4 @@
+variant,soil_MMT,epa_2022_Tg,soil_over_epa,n_states,note
+D_allocated:v1,158.794302,290.800366,0.5461,50,"consistency check, not validation; Liang dry EF; indirect unchanged"
+D_allocated:v2,135.679836,290.800366,0.4666,50,"consistency check, not validation; Liang dry EF; indirect unchanged"
+D_allocated:v3,127.799533,290.800366,0.4395,50,"consistency check, not validation; Liang dry EF; indirect unchanged"

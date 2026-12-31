@@ -1,0 +1,15 @@
+item,ghgsim_kt_N,epa_2020_kt_N,epa_citation
+synthetic_N,11821.518,11215,Table A-176 year 2020; cropland 11209 plus grassland 6
+manure_N_applied,2950.957,2997,Table A-176 year 2020; managed manure cropland; grassland does not exceed 0.5
+crop_residue,5776.082,6531,Table A-176 year 2020
+PRP,4095.863,4003,Table A-176 year 2020
+grass_residue,0,11149,Table A-176 year 2020; not estimated by ghgsim
+min_SOM_asymbiotic,0,25784,Table A-176 year 2020; cropland 11179 plus grassland 14605; not estimated by ghgsim
+epa_component:synthetic_N_cropland,,11209,Table A-176 year 2020
+epa_component:synthetic_N_grassland,,6,Table A-176 year 2020
+epa_component:managed_manure_cropland,,2997,Table A-176 year 2020
+epa_component:PRP,,4003,Table A-176 year 2020
+epa_component:crop_residue,,6531,Table A-176 year 2020
+epa_component:grass_residue,,11149,Table A-176 year 2020
+epa_component:min_SOM_asymbiotic_cropland,,11179,Table A-176 year 2020
+epa_component:min_SOM_asymbiotic_grassland,,14605,Table A-176 year 2020
